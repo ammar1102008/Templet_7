@@ -1,0 +1,411 @@
+/* Start General rules */
+:root {
+    --main-color: #f3f9ff;
+    --background-color: #ffffff;
+    --default-color: #212529;
+    --heading-color: #2d465e;
+    --accent-color: #0d83fd;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: "Open Sans", serif;
+}
+.main-heading {
+    text-align: center;
+}
+.main-heading h2 {
+    color: var(--heading-color);
+    position: relative;
+    margin-bottom: 2rem;
+}
+.main-heading h2::before {
+    position: absolute;
+    content: "";
+    top: calc(100% + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+.main-heading p {
+    padding-bottom: 60px;
+}
+.testimonials,
+.services,
+.pricing,
+.faq,
+.contact {
+    background-color: #f3f9ff;
+}
+.features-2,
+.call-to-action,
+.testimonials {
+    margin-top: 150px;
+}
+
+/* End General rules */
+/* Start Navber */
+/* nav {
+    position: fixed;
+
+} */
+nav .collapse ul .active,
+nav .collapse ul .nav-link:hover {
+    color: #0d6efd !important;
+}
+@media (max-width: 991px) {
+    nav .container a.main-link {
+        margin-left: auto !important;
+        margin-right: 1rem !important;
+    }
+}
+/* End Navber */
+/* Start Landing  */
+.landing {
+    min-height: calc(100vh - 76px);
+}
+.landing::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--accent-color), transparent 95%) 50%,
+        color-mix(in srgb, var(--accent-color), transparent 98%) 25%,
+        transparent 50%
+    );
+}
+.landing .qut {
+    font-size: 20px;
+    background-color: color-mix(in srgb, var(--accent-color), transparent 92%);
+}
+.landing h1 {
+    font-size: 3.5rem;
+    color: var(--heading-color);
+}
+.landing h1 span {
+    color: var(--accent-color);
+}
+.landing .sub {
+    font-size: 20px;
+}
+.landing .sub .video {
+    cursor: pointer;
+}
+.landing .sub .video:hover {
+    color: var(--accent-color);
+}
+.landing .sub svg {
+    font-size: 30px;
+}
+.landing .stats > div:hover .icon {
+    background-color: var(--accent-color);
+}
+.landing .stats > div:hover .icon svg {
+    color: #ffffff;
+    z-index: 10;
+}
+.landing .stats .icon {
+    background-color: color-mix(in srgb, var(--accent-color), transparent 92%);
+    width: 64px;
+    height: 64px;
+}
+.landing .stats svg {
+    font-size: 25px;
+    color: var(--accent-color);
+}
+/* End Landing  */
+/* Start About us  */
+.abuot-us h5 {
+    color: var(--accent-color);
+}
+.abuot-us .info .profile img {
+    width: 50px;
+}
+.abuot-us .info .contact svg {
+    color: var(--accent-color);
+}
+.abuot-us .container > .row .imgs div {
+    width: 250px;
+    transform: translatey(-50%);
+    left: -30px;
+}
+/* End About us  */
+/* Start Features */
+.features .nav ul {
+    background-color: var(--main-color);
+}
+.features .nav ul li {
+    color: var(--default-color);
+    cursor: pointer;
+}
+.features .nav ul li.active {
+    color: var(--background-color);
+    background-color: var(--accent-color);
+}
+.features .tab-content .content h3::before {
+    position: absolute;
+    content: "";
+    background-color: var(--accent-color);
+    width: 50px;
+    height: 3px;
+    left: 0;
+    bottom: -25px;
+}
+.features .tab-content svg {
+    color: var(--accent-color);
+}
+.features .feat:nth-of-type(1) .features-box {
+    background-color: #fff3e2;
+}
+.features .feat:nth-of-type(2) .features-box {
+    background-color: #deedfd;
+}
+.features .feat:nth-of-type(3) .features-box {
+    background-color: #d5f1e4;
+}
+.features .feat:nth-of-type(4) .features-box {
+    background-color: #fdeded;
+}
+.features .feat svg {
+    font-size: 40px;
+    text-align: left;
+}
+.features .feat:nth-of-type(1) .features-box svg {
+    color: #edb86e;
+}
+.features .feat:nth-of-type(2) .features-box svg {
+    color: #20a5f8;
+}
+.features .feat:nth-of-type(3) .features-box svg {
+    color: #48c88a;
+}
+.features .feat:nth-of-type(4) .features-box svg {
+    color: #f28484;
+}
+/* End Features */
+/* Start Features-2 */
+.features-2 .feats .icon {
+    width: 60px;
+    height: 60px;
+    background-color: #deedfd;
+}
+.features-2 .feats .icon svg {
+    color: var(--accent-color);
+    font-size: 25px;
+}
+.features-2 .image img {
+    width: 300px;
+}
+.features-2 .feats h5 {
+    color: var(--heading-color);
+}
+.features-2 .feats p {
+    color: var(--default-color);
+}
+/* End Features-2 */
+/* Start call to action */
+.call-to-action .container {
+    background-color: var(--accent-color);
+}
+.call-to-action .container a {
+    background-color: color-mix(
+        in srgb,
+        var(--background-color) 15%,
+        transparent
+    ) !important;
+    border: 2px solid var(--background-color) !important;
+    color: var(--background-color);
+    transition: 0.3s;
+}
+.call-to-action .container a:hover {
+    background-color: var(--background-color) !important;
+    color: var(--accent-color);
+}
+/* End call to action */
+/* Start Clients */
+
+/* End Clients */
+/* Start Testimonials */
+.testimonials .img img {
+    width: 90px;
+}
+.testimonials .profile svg {
+    color: #edb86e;
+}
+/* End Testimonials */
+/* Start Stats  */
+.stats .stat p::after {
+    content: "";
+    position: absolute;
+    background-color: var(--accent-color);
+    width: 30px;
+    height: 3px;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* End Stats  */
+/* Start Services */
+.services .services-item .icon {
+    width: 60px;
+    height: 60px;
+    background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+    transition: 0.3s;
+}
+.services .services-item .icon svg {
+    color: var(--accent-color);
+}
+.services .services-item .icon:hover {
+    background-color: var(--accent-color);
+}
+.services .services-item .icon:hover svg {
+    color: var(--background-color);
+}
+.services .services-item .read-more {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+/* End Services */
+/* Start Pricing */
+.pricing svg {
+    color: var(--accent-color);
+}
+.pricing a {
+    background-color: var(--accent-color);
+}
+.pricing a:hover {
+    background-color: var(--accent-color);
+}
+.pricing .row .col-lg-4:nth-of-type(1) .plan,
+.pricing .row .col-lg-4:nth-of-type(3) .plan {
+    transition: 0.3s;
+}
+.pricing .row .col-lg-4:nth-of-type(1) .plan:hover,
+.pricing .row .col-lg-4:nth-of-type(3) .plan:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+.pricing .row .col-lg-4:nth-of-type(2) .plan {
+    background-color: var(--accent-color);
+    color: var(--main-color);
+}
+.pricing .row .col-lg-4:nth-of-type(2) .plan svg {
+    color: var(--main-color);
+}
+.pricing .row .col-lg-4:nth-of-type(2) .plan a {
+    background-color: var(--background-color);
+    color: var(--accent-color);
+}
+.pricing .row .col-lg-4:nth-of-type(2) .plan .most-popular {
+    color: var(--accent-color);
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 600;
+}
+/* End Pricing */
+/* Start FAQ */
+.faq .faq-discription svg {
+    color: var(--accent-color);
+}
+.faq .faq-item {
+    transition: 0.3s;
+}
+.faq .faq-item h6.active,
+.faq .faq-item:hover {
+    color: var(--accent-color);
+}
+.faq .faq-item .faq-content {
+    display: none;
+}
+.faq .faq-item .faq-content.open {
+    display: block;
+}
+/* End FAQ */
+/* Start call to action 2 */
+.call-to-action-2 {
+    background-color: var(--accent-color);
+}
+.call-to-action-2 a {
+    border: 2px solid #dddddd;
+    color: #fff;
+    transition: 0.3s;
+}
+.call-to-action-2 a:hover {
+    border: 2px solid #fff;
+}
+/* End call to action 2 */
+/* Start contact  */
+.contact .contact-info {
+    background-color: var(--accent-color);
+}
+.contact .contact-info .icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    transition: 0.7s;
+    background-color: color-mix(
+        in srgb,
+        var(--background-color),
+        transparent 85%
+    );
+}
+.contact .contact-info li:hover .icon {
+    background-color: color-mix(
+        in srgb,
+        var(--background-color),
+        transparent 60%
+    );
+}
+.contact .contact-form form textarea {
+    height: 217px;
+    resize: none;
+}
+.contact .contact-form form input,
+.contact .contact-form form textarea {
+    outline: none;
+    transition: 0.3s;
+    border: 1px solid #d3d3d3;
+}
+.contact .contact-form form input:not([type="submit"]):focus,
+.contact .contact-form form textarea:focus {
+    border: 1px solid var(--accent-color);
+}
+.contact .contact-form form input[type="submit"] {
+    background-color: var(--accent-color);
+    font-weight: 400;
+}
+/* End contact  */
+/* Start footer  */
+footer h4 {
+    margin-bottom: 20px;
+}
+footer span {
+    color: var(--default-color);
+    padding-bottom: 10px;
+    display: block;
+    cursor: pointer;
+    transition: 0.3s;
+}
+footer span:hover {
+    color: var(--accent-color);
+}
+footer .social .icon svg {
+    color: var(--default-color);
+}
+footer .social .icon {
+    border: 1px solid var(--default-color);
+    transition: 0.3s;
+}
+footer .social .icon:hover,
+footer .social .icon:hover svg {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+/* End footer  */
